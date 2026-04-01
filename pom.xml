@@ -24,7 +24,7 @@ limitations under the License.
     <name>${project.groupId}:${project.artifactId}</name>
     <description>This library allows the creation and handling of shares both simple or complex.</description>
     <url>https://github.com/DavidNavarreICS/SharePortfolio</url>
-    
+
     <licenses>
         <license>
             <name>The Apache License, Version 2.0</name>
@@ -36,8 +36,8 @@ limitations under the License.
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
-        <sonar.organization>davidnavarreics</sonar.organization>
-        <sonar.projectKey>DavidNavarreICS_sharePortfolio</sonar.projectKey>
+        <sonar.organization>lorisvignolles</sonar.organization>
+        <sonar.projectKey>LorisVignolles_sharePortfolio</sonar.projectKey>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <sonar.java.libraries></sonar.java.libraries>
     </properties>
